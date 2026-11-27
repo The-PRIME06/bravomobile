@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, ShieldCheck, Zap, Sparkles } from 'lucide-react';
-import heroImg from '../assets/images/hero-banner.png';
+import heroImg from "../assets/images/images (1).jpg";
 
 export default function HeroBanner({ onExploreClick }) {
   return (
